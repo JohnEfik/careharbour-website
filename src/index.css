@@ -1,0 +1,65 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant data-open { &:where([data-state="open"]), &:where([data-open]:not([data-open="false"])) { @slot; } }
+@custom-variant data-closed { &:where([data-state="closed"]), &:where([data-closed]:not([data-closed="false"])) { @slot; } }
+@custom-variant data-checked { &:where([data-state="checked"]), &:where([data-checked]:not([data-checked="false"])) { @slot; } }
+@custom-variant data-disabled { &:where([data-disabled="true"]), &:where([data-disabled]:not([data-disabled="false"])) { @slot; } }
+
+@theme {
+  --color-harbour: #1e4a8c;
+  --color-deep: #12305f;
+  --color-crescent: #be2430;
+  --color-lamp: #f6d365;
+  --color-lamplight: #fff2c6;
+  --color-ink: #14233b;
+  --color-soft: #475569;
+  --font-display: "Familjen Grotesk Variable", "Arial", sans-serif;
+  --font-body: "Atkinson Hyperlegible Next", "Verdana", sans-serif;
+  --animate-open: open .35s cubic-bezier(.2,.7,.2,1);
+  --animate-close: close .25s ease-out;
+  @keyframes open { from { height: 0 } to { height: var(--radix-accordion-content-height) } }
+  @keyframes close { from { height: var(--radix-accordion-content-height) } to { height: 0 } }
+}
+/* shadcn/ui tokens, mapped to the CareHarbour palette */
+@theme inline {
+  --color-background: #fff; --color-foreground: var(--color-ink);
+  --color-popover: #fff; --color-popover-foreground: var(--color-ink);
+  --color-primary: var(--color-harbour); --color-primary-foreground: #fff;
+  --color-muted: #eef2f8; --color-muted-foreground: var(--color-soft);
+  --color-accent: var(--color-lamplight); --color-accent-foreground: var(--color-ink);
+  --color-destructive: var(--color-crescent);
+  --color-border: #c3cddb; --color-input: #66758c; --color-ring: var(--color-harbour);
+}
+@layer base {
+  html { color-scheme: light; scroll-padding-top: 96px; }
+  body { @apply bg-white text-ink font-body; font-size: 18px; line-height: 1.6; overflow-x: clip; }
+  h1, h2, h3 { @apply font-display font-bold; letter-spacing: -.03em; line-height: 1.02; text-wrap: balance; }
+  h3 { letter-spacing: -.02em; line-height: 1.12; }
+  :focus-visible { outline: 3px solid var(--color-crescent); outline-offset: 3px; }
+  .on-dark :focus-visible, .on-dark:focus-visible { outline-color: var(--color-lamp); }
+}
+@utility wrap { width: min(1320px, 100% - 2.5rem); margin-inline: auto; @media (width >= 64rem) { width: min(1320px, 100% - 6rem); } }
+@utility btn { @apply inline-flex min-h-13 items-center gap-2 rounded-full px-7 font-semibold transition-colors duration-200 cursor-pointer; }
+@utility link { @apply inline-flex min-h-11 items-center gap-1.5 font-semibold underline decoration-2 underline-offset-[6px] transition-[text-underline-offset] duration-200; &:hover { text-underline-offset: 10px; } }
+@utility prose { max-width: 70ch;
+  & h2 { font-size: clamp(1.6rem, 2.4vw, 2.1rem); margin-top: 2.75rem; }
+  & h3 { font-size: 1.4rem; margin-top: 2rem; }
+  & p, & ul, & ol { margin-top: 1rem; }
+  & ul { list-style: disc; padding-left: 1.4rem; } & ol { list-style: decimal; padding-left: 1.5rem; }
+  & li { margin-top: .5rem; } & li::marker { color: var(--color-crescent); font-weight: 600; }
+  & a:not(.btn) { color: var(--color-harbour); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+}
+@utility big { font-size: clamp(2.5rem, 5.2vw, 4.75rem); }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+/* room for descenders inside the reveal mask */
+.split-line { padding-bottom: .2em; }
+.split-line-mask { margin-bottom: -.2em; }
+.split-parent { padding-bottom: .2em; margin-bottom: -.2em; }
+
+@media print {
+  .no-print { display: none !important; }
+  body { font-size: 12pt; }
+  * { print-color-adjust: exact; }
+}
