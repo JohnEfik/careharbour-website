@@ -64,14 +64,14 @@ function Header() {
           {nav.map(([t, to]) => <NavLink key={to} to={to} className="flex min-h-11 items-center decoration-crescent decoration-3 underline-offset-8 hover:underline aria-[current=page]:underline">{t}</NavLink>)}
         </nav>
         <div className="flex items-center gap-3">
-          <Link to={ASSESSMENT_URL} className="btn hidden min-h-11 bg-harbour px-4 text-base whitespace-nowrap text-white hover:bg-deep md:inline-flex">Take the Wellness Assessment</Link>
+          <Link to={ASSESSMENT_URL} className="btn hidden min-h-11 bg-crescent px-4 text-base whitespace-nowrap text-white hover:bg-deep md:inline-flex">Take the Wellness Assessment</Link>
           <Link to="#urgent" className="btn hidden min-h-11 border-2 border-crescent px-4 text-base whitespace-nowrap text-crescent hover:bg-crescent hover:text-white sm:inline-flex"><Phone className="size-4.5" aria-hidden="true" />Urgent help</Link>
           <button ref={toggle} type="button" aria-expanded={open} aria-controls="menu" aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen(!open)} className="grid size-11 cursor-pointer place-items-center xl:hidden">{open ? <X /> : <Menu />}</button>
         </div>
       </div>
       <nav id="menu" aria-label="Main menu" hidden={!open} className="absolute inset-x-0 max-h-[calc(100svh-5rem)] overflow-y-auto border-t border-ink/15 bg-white pb-5 shadow-xl xl:hidden" data-lenis-prevent>
         <div className="wrap flex flex-col">
-          <Link to={ASSESSMENT_URL} className="btn my-4 justify-center bg-harbour text-white hover:bg-deep md:hidden">Take the Wellness Assessment</Link>
+          <Link to={ASSESSMENT_URL} className="btn my-4 justify-center bg-crescent text-white hover:bg-deep md:hidden">Take the Wellness Assessment</Link>
           {[...nav, ['Resource Library', '/compass/resource-library'], ['Urgent help', '#urgent']].map(([t, to]) => <Link key={t} to={to} className="flex min-h-13 items-center border-b border-ink/15 font-display text-2xl font-bold">{t}</Link>)}
         </div>
       </nav>
