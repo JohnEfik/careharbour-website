@@ -59,7 +59,7 @@ function Header() {
   return (
     <header className="no-print sticky top-0 z-30 bg-white" onKeyDown={(e) => { if (open && e.key === 'Escape') { setOpen(false); toggle.current?.focus() } }}>
       <div className="wrap flex h-20 items-center justify-between gap-6">
-        <Link to="/" aria-label="CareHarbour Canada, home"><img src={logo} alt="" width={152} height={48} className="h-12 w-auto" /></Link>
+        <Link to="/" aria-label="CareHarbour Canada, home"><img src={logo} alt="" width={166} height={48} className="h-12 w-auto" /></Link>
         <nav aria-label="Main" className="hidden gap-7 text-[17px] font-semibold xl:flex">
           {nav.map(([t, to]) => <NavLink key={to} to={to} className="flex min-h-11 items-center decoration-crescent decoration-3 underline-offset-8 hover:underline aria-[current=page]:underline">{t}</NavLink>)}
         </nav>
@@ -107,7 +107,7 @@ function Footer({ closing }: { closing: boolean }) {
         )}
         <div className="grid gap-10 pt-14 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div>
-            <img src={logoReverse} alt="CareHarbour Canada" width={178} height={56} className="h-14 w-auto" />
+            <img src={logoReverse} alt="CareHarbour Canada" width={194} height={56} className="h-14 w-auto" />
             <p className="mt-6 max-w-[32ch]">Care is our purpose. Connection is our strength. Empowerment is our commitment.</p>
             <a href={`mailto:${EMAIL}`} className="mt-3 inline-flex min-h-11 items-center text-base underline underline-offset-4">{EMAIL}</a>
           </div>
