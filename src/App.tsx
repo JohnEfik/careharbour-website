@@ -1,7 +1,6 @@
 import { Route, Routes } from 'react-router'
 import Layout from '@/components/Layout'
 import { About, Accessibility, NotFound, Privacy, Safety, Terms } from '@/pages/Info'
-import Assessment from '@/pages/Assessment'
 import CompassPage from '@/pages/CompassPage'
 import Contact from '@/pages/Contact'
 import Exchange from '@/pages/Exchange'
@@ -16,7 +15,6 @@ export default function App() {
         <Route index element={<Home />} />
         <Route path="about" element={<About />} />
         <Route path="compass" element={<CompassPage />} />
-        <Route path="compass/wellness-assessment" element={<Assessment />} />
         <Route path="compass/resource-library" element={<Library />} />
         <Route path="compass/resource-library/:slug" element={<ArticlePage />} />
         <Route path="wellness-exchange" element={<Exchange />} />

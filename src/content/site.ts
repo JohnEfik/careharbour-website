@@ -1,6 +1,8 @@
 import { articles } from './articles'
 
 export const EMAIL = 'info@careharbourcanada.com'
+/** The Wellness Assessment is a separate CareHarbour platform. Every assessment link uses this address. */
+export const ASSESSMENT_URL = 'https://chplatform.netlify.app/'
 
 export const nav = [
   ['Compass', '/compass'], ['Wellness Exchange', '/wellness-exchange'], ['Partnership Network', '/partnership-network'],
@@ -9,7 +11,7 @@ export const nav = [
 
 export const footer: [string, [string, string][]][] = [
   ['Explore', [['Home', '/'], ['CareHarbour Compass', '/compass'], ['Wellness Exchange', '/wellness-exchange'], ['Partnership Network', '/partnership-network'], ['About us', '/about'], ['Contact', '/contact']]],
-  ['Useful links', [['Wellness Assessment', '/compass/wellness-assessment'], ['Resource Library', '/compass/resource-library'], ['Frequently asked questions', '/contact#faq'], ['Register an organization', '/partnership-network/register-organization'], ['Register as a professional', '/partnership-network/register-professional']]],
+  ['Useful links', [['Wellness Assessment', ASSESSMENT_URL], ['Resource Library', '/compass/resource-library'], ['Frequently asked questions', '/contact#faq'], ['Register an organization', '/partnership-network/register-organization'], ['Register as a professional', '/partnership-network/register-professional']]],
   ['Policies', [['Privacy policy', '/privacy'], ['Terms of use', '/terms'], ['Accessibility', '/accessibility'], ['Disclaimer and safety', '/safety']]],
 ]
 
@@ -18,7 +20,6 @@ export const pages: { path: string; title: string; description: string }[] = [
   { path: '/', title: 'CareHarbour Canada: Connecting People. Supporting Lives.', description: 'CareHarbour connects individuals, caregivers and care receivers with relevant information, wellness resources, professional expertise and community support.' },
   { path: '/about', title: 'About us', description: 'The vision, mission, philosophy, values and approach of CareHarbour Canada Inc.' },
   { path: '/compass', title: 'CareHarbour Compass', description: 'Find information, understand your needs and explore your support options across eight areas of support.' },
-  { path: '/compass/wellness-assessment', title: 'Wellness Assessment', description: 'A 5 to 8 minute self-reflection tool that helps you see where more information or support may help. It is not a medical assessment.' },
   { path: '/compass/resource-library', title: 'Resource Library', description: 'Plain-language articles and official services for individuals, caregivers, care receivers and families.' },
   ...articles.map((a) => ({ path: `/compass/resource-library/${a.slug}`, title: a.title, description: a.intro })),
   { path: '/wellness-exchange', title: 'Wellness Exchange', description: 'Real conversations about health, caregiving, relationships, wellness and community life. Suggest a topic, ask a question or share an experience.' },

@@ -71,7 +71,7 @@ export function Privacy() {
       <h2>What we collect</h2>
       <ul>
         <li><strong>Forms.</strong> When you send an enquiry, a Wellness Exchange submission or a Partnership Network registration, we receive the details you type in, such as your name, contact details and message. Each form shows which fields are optional.</li>
-        <li><strong>Wellness Assessment.</strong> Your answers are processed only in your own browser. They are not sent to us, emailed or saved, and they disappear when you close, refresh or leave the page.</li>
+        <li><strong>Wellness Assessment.</strong> The assessment runs on a separate CareHarbour platform, not on this website. This website does not receive your answers. Read the privacy information on the platform before you begin.</li>
         <li><strong>Email.</strong> If you email us, we receive your address and what you write.</li>
         <li><strong>Technical records.</strong> Like most websites, this one runs on a hosting service that may record basic details about visits, such as an IP address and the page requested.</li>
       </ul>
@@ -157,7 +157,7 @@ export function Safety() {
       <h2>External resources</h2>
       <p>External resources and listings help you explore available options. They do not guarantee eligibility or availability, or constitute an endorsement.</p>
       <h2>The Wellness Assessment</h2>
-      <p>The assessment is a self-reflection tool, not an emergency screening tool. A high score is not a diagnosis, and a low score does not mean someone is safe or does not need help. Nobody at CareHarbour sees your answers.</p>
+      <p>The assessment is a self-reflection tool, not an emergency screening tool. A high score is not a diagnosis, and a low score does not mean someone is safe or does not need help. It runs on a separate platform. If you need urgent help, call the numbers above. Do not rely on your assessment answers to reach us.</p>
     </Policy>
   )
 }

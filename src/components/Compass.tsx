@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { Link } from 'react-router'
 import { areas } from '@/content/areas'
+import { ASSESSMENT_URL } from '@/content/site'
 
 export default function Compass() {
   const [on, setOn] = useState(0)
@@ -47,7 +48,7 @@ export default function Compass() {
             <p className="mt-3 max-w-[48ch]">{short}</p>
           </div>
           <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-4">
-            <Link to="/compass/wellness-assessment" className="btn bg-white text-harbour hover:bg-lamp hover:text-ink">Take the Wellness Assessment</Link>
+            <Link to={ASSESSMENT_URL} className="btn bg-white text-harbour hover:bg-lamp hover:text-ink">Take the Wellness Assessment</Link>
             <Link to={`/compass#${slug}`} className="link">Explore Compass</Link>
           </div>
           <p className="mt-7 max-w-[52ch] text-base text-white/85">The assessment takes 5 to 8 minutes. It is a self-reflection tool, not a medical assessment.</p>

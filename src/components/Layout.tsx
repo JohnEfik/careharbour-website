@@ -4,7 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Lenis from 'lenis'
 import { Menu, Phone, X } from 'lucide-react'
 import { Link, NavLink, Outlet, useLocation, useNavigationType } from 'react-router'
-import { EMAIL, footer, fullTitle, nav } from '@/content/site'
+import { ASSESSMENT_URL, EMAIL, footer, fullTitle, nav } from '@/content/site'
 import logo from '@/logo.svg'
 import logoReverse from '@/logo-reverse.svg'
 
@@ -70,7 +70,7 @@ function Header() {
       </div>
       <nav id="menu" aria-label="Main menu" hidden={!open} className="absolute inset-x-0 max-h-[calc(100svh-5rem)] overflow-y-auto border-t border-ink/15 bg-white pb-5 shadow-xl xl:hidden" data-lenis-prevent>
         <div className="wrap flex flex-col">
-          {[...nav, ['Wellness Assessment', '/compass/wellness-assessment'], ['Resource Library', '/compass/resource-library'], ['Urgent help', '#urgent']].map(([t, to]) => <Link key={t} to={to} className="flex min-h-13 items-center border-b border-ink/15 font-display text-2xl font-bold">{t}</Link>)}
+          {[...nav, ['Wellness Assessment', ASSESSMENT_URL], ['Resource Library', '/compass/resource-library'], ['Urgent help', '#urgent']].map(([t, to]) => <Link key={t} to={to} className="flex min-h-13 items-center border-b border-ink/15 font-display text-2xl font-bold">{t}</Link>)}
         </div>
       </nav>
     </header>

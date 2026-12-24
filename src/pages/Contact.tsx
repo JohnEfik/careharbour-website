@@ -7,7 +7,7 @@ const faqs = [
   ['Does CareHarbour provide direct healthcare or personal care services?', 'No. CareHarbour provides information, wellness resources, education, service navigation and connections. It does not replace healthcare providers, direct-care agencies or emergency services.'],
   ['Who can use CareHarbour?', 'Individuals, caregivers, care receivers, professionals and organizations can explore the sections that are relevant to them. You do not need an account.'],
   ['Is the Wellness Assessment a medical assessment?', 'No. It is a self-reflection tool that helps you see where information or support may be helpful. It does not diagnose conditions or replace a professional assessment.'],
-  ['Does CareHarbour keep my assessment answers?', 'No. Your answers stay in your browser while the page is open. They are not sent to us or saved.'],
+  ['Does CareHarbour keep my assessment answers?', 'The assessment runs on a separate CareHarbour platform, and this website does not receive your answers. Read the privacy information on the platform before you begin.'],
   ['Does CareHarbour provide referrals?', 'CareHarbour helps you find relevant service information. A listing or resource suggestion does not guarantee acceptance, eligibility, availability or a formal referral.'],
   ['Can organizations and professionals join the network?', 'Yes. The Partnership Network has separate registration forms for organizations and professionals, and we review each one. Member accounts and online profiles are planned and not available yet.'],
   ['Can I participate in Wellness Exchange?', 'Yes. Submit a topic, question, story or guest enquiry. Participation and publication are subject to review, scheduling and consent.'],

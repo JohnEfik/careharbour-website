@@ -3,9 +3,10 @@ import { CarerArt, ReceiverArt, SelfArt } from '@/components/Art'
 import PageHero from '@/components/PageHero'
 import { areas } from '@/content/areas'
 import { articles } from '@/content/articles'
+import { ASSESSMENT_URL } from '@/content/site'
 
 const offers = [
-  ['Wellness and needs assessment', 'Structured self-reflection questions that help you see where more information, resources or support may help.', '/compass/wellness-assessment'],
+  ['Wellness and needs assessment', 'Structured self-reflection questions that help you see where more information, resources or support may help.', ASSESSMENT_URL],
   ['Educational resources', 'Plain-language articles on caregiving, stress, family conversations and finding services.', '/compass/resource-library'],
   ['Support and service navigation', 'Official phone lines and websites that can point you to community, health and social services.', '/compass/resource-library#services'],
 ] as const
@@ -37,7 +38,7 @@ export default function CompassPage() {
   return (
     <>
       <PageHero tone="harbour" title="CareHarbour Compass" art={<Dial />} lede={<p>Find information. Understand your needs. Explore your support options. Compass is a starting point whether you are managing your own wellness, supporting a family member or learning about community services.</p>}>
-        <Link to="/compass/wellness-assessment" className="btn bg-white text-harbour hover:bg-lamp hover:text-ink">Take the Wellness Assessment</Link>
+        <Link to={ASSESSMENT_URL} className="btn bg-white text-harbour hover:bg-lamp hover:text-ink">Take the Wellness Assessment</Link>
         <Link to="/compass/resource-library" className="link">Explore resources</Link>
       </PageHero>
 
@@ -105,7 +106,7 @@ export default function CompassPage() {
         <div className="wrap flex flex-col justify-between gap-8 py-16 lg:flex-row lg:items-center">
           <h2 className="max-w-[20ch] text-[clamp(2rem,3.6vw,3.25rem)]">Start by finding out what support may help</h2>
           <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
-            <Link to="/compass/wellness-assessment" className="btn bg-crescent text-white hover:bg-deep">Take the Wellness Assessment</Link>
+            <Link to={ASSESSMENT_URL} className="btn bg-crescent text-white hover:bg-deep">Take the Wellness Assessment</Link>
             <Link to="/compass/resource-library" className="link">Explore resources</Link>
           </div>
         </div>

@@ -5,7 +5,6 @@ React, TypeScript, Vite and Tailwind CSS. Every page is prerendered to HTML, so 
 ```bash
 npm install
 npm run dev      # work on the site
-npm test         # assessment scoring tests
 npm run build    # writes the finished site to dist/
 ```
 
@@ -13,9 +12,9 @@ npm run build    # writes the finished site to dist/
 
 ## Where things are
 
-- `src/content/`: articles, the eight support areas, official services, page titles, menus and assessment scoring
+- `src/content/`: articles, the eight support areas, official services, page titles and menus
 - `src/pages/`: the pages
 - `src/components/Art.tsx`: the illustrations, drawn in code in the brand colours
 - `src/components/Form.tsx`: the forms, delivered to the CareHarbour inbox through FormSubmit
 
-Wellness Assessment answers stay in the visitor's browser. If that ever changes, update the assessment introduction, the FAQ and the privacy policy at the same time.
+The Wellness Assessment is a separate platform. Its address is `ASSESSMENT_URL` in `src/content/site.ts`.
