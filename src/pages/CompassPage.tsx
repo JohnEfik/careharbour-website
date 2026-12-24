@@ -82,7 +82,7 @@ export default function CompassPage() {
           <h2 className="big max-w-[14ch]">Eight areas of support</h2>
           <div className="mt-14 grid gap-x-20 gap-y-12 md:grid-cols-2">
             {areas.map(({ slug, name, text, Icon }) => {
-              const read = articles.filter((a) => a.areas.includes(slug)).slice(0, 2)
+              const read = articles.filter((a) => a.areas.includes(slug)).slice(0, 3)
               return (
                 <div key={slug} id={slug} className="grid grid-cols-[auto_1fr] gap-x-6 outline-none">
                   <Icon className="mt-0.5 size-9 text-lamp" strokeWidth={1.6} aria-hidden="true" />
