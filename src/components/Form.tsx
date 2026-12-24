@@ -85,6 +85,9 @@ const messages: Record<string, string> = {
   Message: 'Write your message.', Subject: 'Enter a subject.', 'Consent to contact': 'Tick this box so we can reply to you.', 'Terms and privacy': 'Tick this box to continue.',
 }
 
+/** The time in Ontario. FormSubmit stamps its emails in UTC, so we send our own. */
+const easternTime = () => `${new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Toronto', dateStyle: 'long', timeStyle: 'short' }).format(new Date())} ET`
+
 /** Checks the fields, then sends them to CareHarbour's inbox through FormSubmit. */
 export function EnquiryForm({ subject, button, children, thanks }: { subject: string; button: string; children: ReactNode; thanks: string }) {
   const [errors, setErrors] = useState<Errors>({})
@@ -110,7 +113,7 @@ export function EnquiryForm({ subject, button, children, thanks }: { subject: st
     try {
       const res = await fetch(`https://formsubmit.co/ajax/${EMAIL}`, {
         method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(Object.fromEntries(new FormData(form))), signal: AbortSignal.timeout(20000),
+        body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), 'Submitted at': easternTime() }), signal: AbortSignal.timeout(20000),
       })
       const body = await res.json()
       if (!res.ok || String(body.success) !== 'true') throw new Error(body.message)

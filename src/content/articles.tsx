@@ -107,6 +107,47 @@ export const articles: Article[] = [
     </>,
   },
   {
+    slug: 'free-legal-services-in-ontario', title: 'Free legal services in Ontario', updated: 'December 2026', topic: 'legal',
+    intro: 'Where to find free legal information and advice, and how to prepare for your first call.',
+    categories: ['Service navigation', 'Caregiving'], areas: ['system-navigation'],
+    links: [['Legal Aid Ontario', 'https://www.legalaid.on.ca/'], ['Find a community legal clinic', 'https://www.legalaid.on.ca/legal-clinics/'], ['Steps to Justice', 'https://stepstojustice.ca/'], ['Pro Bono Ontario', 'https://www.probonoontario.org/'], ['Law Society Referral Service', 'https://findlegalhelp.ca/'], ['Advocacy Centre for the Elderly', 'https://www.acelaw.ca/'], ['ARCH Disability Law Centre', 'https://archdisabilitylaw.ca/'], on211],
+    body: <>
+      <p>Legal questions often come up alongside care. You may have a problem with housing, benefits, work, debt or a decision about someone's care. Several services in Ontario offer free legal information or advice. Each has its own rules about who it can help and which problems it covers.</p>
+      <h2>Information or advice</h2>
+      <p><strong>Legal information</strong> explains the law in general. <strong>Legal advice</strong> is about your own situation, and comes from a lawyer, a licensed paralegal or someone they supervise. Reading general information first can help you ask better questions.</p>
+      <h2>Match your need to a starting point</h2>
+      <ul>
+        <li><strong>To read about the law in plain language:</strong> visit Steps to Justice at stepstojustice.ca. It covers topics such as family, housing, employment and human rights law.</li>
+        <li><strong>If you have a low income:</strong> call Legal Aid Ontario at 1-800-668-8258. Help depends on your finances and the type of legal problem. You can also ask about community legal clinics, which give free legal information, advice or representation close to home.</li>
+        <li><strong>For housing, employment, debt or another civil problem:</strong> call the Pro Bono Ontario hotline at 1-855-255-7256. It offers up to 30 minutes of free advice to people who cannot afford a lawyer. It does not cover criminal, family or immigration law.</li>
+        <li><strong>If you want to speak with a lawyer or paralegal in private practice:</strong> request a referral from the Law Society Referral Service at findlegalhelp.ca. The first consultation is free for up to 30 minutes. You pay for any work after that.</li>
+        <li><strong>For a problem in long-term care or a retirement home, or another issue affecting an older adult:</strong> call the Advocacy Centre for the Elderly at 1-855-598-2656. It is a legal clinic for seniors with low incomes, and its direct services are for people in the Greater Toronto Area who meet its eligibility rules. It does not prepare wills or powers of attorney.</li>
+        <li><strong>If you have a disability and a disability-related legal question:</strong> call ARCH Disability Law Centre at 1-866-482-2724. Its advice and referral service is free and confidential for people with disabilities across Ontario.</li>
+      </ul>
+      <p>If you are not sure where to begin, call 211 and ask about legal services near you.</p>
+      <h2>Before you call</h2>
+      <ol>
+        <li>Write down what happened, with dates, in a few sentences.</li>
+        <li>Gather letters, notices, contracts and emails about the problem.</li>
+        <li>Look for deadlines, such as a hearing date or a date to reply by, and mention them first.</li>
+        <li>Have your income details ready, because some services ask about them.</li>
+        <li>If you are calling for someone else, have them with you if possible. The service may need to speak with them directly.</li>
+      </ol>
+      <h2>Questions you can ask</h2>
+      <ul>
+        <li>Can you help with this type of problem, and am I eligible?</li>
+        <li>Is everything free, or could there be costs later?</li>
+        <li>Is there a deadline I need to meet?</li>
+        <li>What should I do next, and what should I avoid doing?</li>
+        <li>Is an interpreter available?</li>
+        <li>If you cannot help, who should I call?</li>
+      </ul>
+      <h2>If it is urgent</h2>
+      <p>Legal deadlines can be short. If you have received court papers, an eviction notice or a decision you disagree with, ask for advice as soon as you can. If someone is in immediate danger, call 911.</p>
+      <p>Phone numbers, hours and eligibility rules change, so confirm them with the service.</p>
+    </>,
+  },
+  {
     slug: 'time-off-work-to-give-care', title: 'Taking time off work to give care', updated: 'December 2026', topic: 'financial or employment',
     intro: 'An introduction to Employment Insurance caregiving benefits, and questions to ask before you apply.',
     categories: ['Financial information', 'Caregiving'], areas: ['financial-and-employment'],
