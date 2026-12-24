@@ -58,19 +58,21 @@ function Header() {
   useEffect(() => setOpen(false), [key])
   return (
     <header className="no-print sticky top-0 z-30 bg-white" onKeyDown={(e) => { if (open && e.key === 'Escape') { setOpen(false); toggle.current?.focus() } }}>
-      <div className="wrap flex h-20 items-center justify-between gap-6">
-        <Link to="/" aria-label="CareHarbour Canada, home"><img src={logo} alt="" width={152} height={48} className="h-12 w-auto" /></Link>
-        <nav aria-label="Main" className="hidden gap-7 text-[17px] font-semibold xl:flex">
+      <div className="wrap flex h-20 items-center justify-between gap-4">
+        <Link to="/" aria-label="CareHarbour Canada, home" className="shrink-0"><img src={logo} alt="" width={166} height={48} className="h-12 w-auto" /></Link>
+        <nav aria-label="Main" className="hidden gap-4 text-base font-semibold whitespace-nowrap xl:flex min-[1440px]:gap-6 min-[1440px]:text-[17px]">
           {nav.map(([t, to]) => <NavLink key={to} to={to} className="flex min-h-11 items-center decoration-crescent decoration-3 underline-offset-8 hover:underline aria-[current=page]:underline">{t}</NavLink>)}
         </nav>
         <div className="flex items-center gap-3">
-          <Link to="#urgent" className="btn hidden min-h-11 border-2 border-crescent px-5 text-crescent hover:bg-crescent hover:text-white sm:inline-flex"><Phone className="size-4.5" aria-hidden="true" />Urgent help</Link>
+          <Link to={ASSESSMENT_URL} className="btn hidden min-h-11 bg-crescent px-4 text-base whitespace-nowrap text-white hover:bg-deep md:inline-flex">Take the Wellness Assessment</Link>
+          <Link to="#urgent" className="btn hidden min-h-11 border-2 border-crescent px-4 text-base whitespace-nowrap text-crescent hover:bg-crescent hover:text-white sm:inline-flex"><Phone className="size-4.5" aria-hidden="true" />Urgent help</Link>
           <button ref={toggle} type="button" aria-expanded={open} aria-controls="menu" aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen(!open)} className="grid size-11 cursor-pointer place-items-center xl:hidden">{open ? <X /> : <Menu />}</button>
         </div>
       </div>
       <nav id="menu" aria-label="Main menu" hidden={!open} className="absolute inset-x-0 max-h-[calc(100svh-5rem)] overflow-y-auto border-t border-ink/15 bg-white pb-5 shadow-xl xl:hidden" data-lenis-prevent>
         <div className="wrap flex flex-col">
-          {[...nav, ['Wellness Assessment', ASSESSMENT_URL], ['Resource Library', '/compass/resource-library'], ['Urgent help', '#urgent']].map(([t, to]) => <Link key={t} to={to} className="flex min-h-13 items-center border-b border-ink/15 font-display text-2xl font-bold">{t}</Link>)}
+          <Link to={ASSESSMENT_URL} className="btn my-4 justify-center bg-crescent text-white hover:bg-deep md:hidden">Take the Wellness Assessment</Link>
+          {[...nav, ['Resource Library', '/compass/resource-library'], ['Urgent help', '#urgent']].map(([t, to]) => <Link key={t} to={to} className="flex min-h-13 items-center border-b border-ink/15 font-display text-2xl font-bold">{t}</Link>)}
         </div>
       </nav>
     </header>
@@ -107,7 +109,7 @@ function Footer({ closing }: { closing: boolean }) {
         )}
         <div className="grid gap-10 pt-14 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div>
-            <img src={logoReverse} alt="CareHarbour Canada" width={178} height={56} className="h-14 w-auto" />
+            <img src={logoReverse} alt="CareHarbour Canada" width={194} height={56} className="h-14 w-auto" />
             <p className="mt-6 max-w-[32ch]">Care is our purpose. Connection is our strength. Empowerment is our commitment.</p>
             <a href={`mailto:${EMAIL}`} className="mt-3 inline-flex min-h-11 items-center text-base underline underline-offset-4">{EMAIL}</a>
           </div>
